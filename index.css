@@ -111,7 +111,7 @@ body {
 
 
 
-/* hero section */
+
 
 .hero {
   display: flex;
@@ -513,7 +513,7 @@ body {
 }
 
 
-/* ==================== CONTACT & JOIN SECTION ==================== */
+
 .contact-section {
   padding: 80px 60px;
   background-color: #0b0d1e;
@@ -528,7 +528,6 @@ body {
   align-items: stretch;
 }
 
-/* Left Column: Contact Info */
 .contact-info {
   flex: 1;
   background-color: #141834;
@@ -581,7 +580,7 @@ body {
   line-height: 1.5;
 }
 
-/* Right Column: Form */
+
 .contact-form {
   flex: 1.3;
   background-color: #141834;
@@ -663,7 +662,7 @@ body {
   color: #4ade80;
 }
 
-/* Footer */
+
 .footer {
   background-color: #060812;
   color: #8f9bb3;
