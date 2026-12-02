@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gym Website</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div>
+       <a href="#home"> <img src="./images/gym-logo.jpeg" alt="Gym Logo" class="logo"></a>
+      </div>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a class="nav-link" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#programs">Programs</a></li>
+        <li><a class="nav-link" href="#trainers">Trainers</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="buttons-container">
+
+       <div>
+        <a class="join-btn" href="#join">Join Now</a>
+      </div>
+
+      <div>
+        <a id="whatsappLink" href="#" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp"><img src="./images/whatsapp-img.png" class=whatsapp-icon /></a>
+      </div>
+
+      <div>
+        <a class="login-btn" id="openLoginBtn" href="#login">Login</a>
+      </div>
+
+      </div>
+
+      
+      <div class="menu-toggle" id="mobile-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+
+
+  <div class="login" id="login-modal">
+      
+    <div class="login-content">
+      <span  id="closeLoginBtn" class="close-btn">&times;</span>
+        <h2>Login</h2>
+      <form id="loginForm">
+      
+        <input type="email" placeholder="Email" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit" class="login-submit-btn">Login</button>
+
+        <p id="loginMessage" class="success-msg"></p>
+      </form>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="hero-tagline">Unleash Your Potential</span>
+        <h1>Build Strength, Confidence &amp; Endurance</h1>
+        <p>
+          Join our community of dedicated athletes and expert trainers. Whether you're 
+          just starting out or pushing for a new personal record, we have the equipment 
+          and coaching to get you there.
+        </p>
+        <div class="hero-buttons">
+          <a href="#join" class="btn-primary">Start Free Trial</a>
+          <a href="#programs" class="btn-secondary">Explore Programs</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="./images/side-img.jpeg" alt="Athlete working out at the gym">
+      </div>
+    </section>
+
+   
+    <section class="programs-section" id="programs">
+      <div class="section-header">
+        <span class="section-tagline">What We Offer</span>
+        <h2>Our Fitness Programs</h2>
+        <p>Discover our variety of fitness programs designed to meet your unique goals and preferences.</p>
+      </div>
+
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All Programs</button>
+        <button class="filter-btn" data-filter="strength">Strength</button>
+        <button class="filter-btn" data-filter="cardio">Cardio &amp; HIIT</button>
+        <button class="filter-btn" data-filter="flexibility">Yoga &amp; Mobility</button>
+      </div>
+
+      <div class="programs-grid" id="programs-grid"></div>
+    </section>
+  </main>
+
+  <section class="trainers-section" id="trainers">
+    <div class="section-header">
+        <span>Expert Guidance</span>
+        <h2>Meet Our Trainers</h2>
+        <p>Learn from certified professionals who are dedicated to helping you achieve your fitness goals.</p>
+    </div>
+
+    <div class="trainers-grid" id="trainers-grid"></div>
+    
+  </section>
+
+
+  
+    <section class="contact-section" id="contact">
+      <div class="section-header" id="join">
+        <span class="section-tagline">Get In Touch</span>
+        <h2>Start Your Fitness Journey Today</h2>
+        <p>Have questions or ready to claim your free trial? Fill out the form below and our team will reach out shortly.</p>
+      </div>
+
+      <div class="contact-container">
+        
+        <div class="contact-info">
+          <h3>Visit Our Gym</h3>
+          <p class="contact-desc">
+            Drop by for a free facility tour, meet our certified coaches, and see our equipment in action.
+          </p>
+
+          <div class="info-item">
+            <span class="info-icon">📍</span>
+            <div>
+              <h4>Location</h4>
+              <p>2nd Floor, Fitness Plaza, Main Road, Kadapa, Andhra Pradesh</p>
+            </div>
+          </div>
+
+                    <div class="map-container">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30905.43566026059!2d78.7856292743164!3d14.474382400000007!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bb3737dd52f07cf%3A0x989f3078a4a94200!2sSpan%20fitness%20equipment!5e0!3m2!1sen!2sin!4v1796191454764!5m2!1sen!2sin" 
+              width="100%" 
+              height="220" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
+          </div>
+
+
+          <div class="info-item">
+            <span class="info-icon">📞</span>
+            <div>
+              <h4>Phone</h4>
+              <p>+91 98765 43210</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <span class="info-icon">✉️</span>
+            <div>
+              <h4>Email</h4>
+              <p>info@powerhousegym.in</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <span class="info-icon">⏰</span>
+            <div>
+              <h4>Working Hours</h4>
+              <p>Mon – Sat: 5:30 AM – 10:00 PM<br>Sunday: 6:00 AM – 12:00 PM</p>
+            </div>
+          </div>
+        </div>
+
+       
+        <form class="contact-form" id="contact-form">
+          <h3>Join Now / Send a Message</h3>
+
+          <div class="form-group">
+            <label for="full-name">Full Name</label>
+            <input type="text" id="full-name" placeholder="Enter your name" required>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="you@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" placeholder="+91 98765 43210" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="program-select">Interested Program</label>
+            <select id="program-select" required>
+              <option value="" disabled selected>Select a program</option>
+              <option value="Strength & Hypertrophy">Strength &amp; Hypertrophy</option>
+              <option value="High-Intensity HIIT">High-Intensity HIIT</option>
+              <option value="Power Yoga & Mobility">Power Yoga &amp; Mobility</option>
+              <option value="Functional Cross-Training">Functional Cross-Training</option>
+              <option value="Free Trial Session">7-Day Free Trial</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message / Fitness Goal</label>
+            <textarea id="message" rows="4" placeholder="Tell us about your fitness goals..."></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">Submit Request</button>
+          <p class="form-status" id="form-status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="footer">
+    <p>&copy; 2026 Gym Website. All Rights Reserved.</p>
+  </footer>
+
+
+
+
+
+  <script src="index.js"></script>
+</body>
+</html>
